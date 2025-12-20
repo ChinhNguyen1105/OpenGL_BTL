@@ -25,7 +25,7 @@
     <Filter Include="Source Files\camera">
       <UniqueIdentifier>{dfa58864-b087-474e-8548-f6b4f066ebfe}</UniqueIdentifier>
     </Filter>
-    <Filter Include="Source Files\objects\store">
+    <Filter Include="Source Files\objects\NguyenSyChinh">
       <UniqueIdentifier>{dc53c1f1-f719-49db-91c4-47e35d9ce0ee}</UniqueIdentifier>
     </Filter>
   </ItemGroup>
@@ -36,17 +36,11 @@
     <ClCompile Include="InitShader.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="Table.cpp">
-      <Filter>Source Files\objects</Filter>
-    </ClCompile>
     <ClCompile Include="Globals.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
     <ClCompile Include="Cube.cpp">
       <Filter>Source Files\primitive</Filter>
-    </ClCompile>
-    <ClCompile Include="Chair.cpp">
-      <Filter>Source Files\objects</Filter>
     </ClCompile>
     <ClCompile Include="Scene.cpp">
       <Filter>Source Files\core</Filter>
@@ -61,7 +55,34 @@
       <Filter>Source Files\camera</Filter>
     </ClCompile>
     <ClCompile Include="House.cpp">
-      <Filter>Source Files\objects\store</Filter>
+      <Filter>Source Files\objects\NguyenSyChinh</Filter>
+    </ClCompile>
+    <ClCompile Include="Cylinder.cpp">
+      <Filter>Source Files\primitive</Filter>
+    </ClCompile>
+    <ClCompile Include="Cone.cpp">
+      <Filter>Source Files\primitive</Filter>
+    </ClCompile>
+    <ClCompile Include="TriangularPrism.cpp">
+      <Filter>Source Files\primitive</Filter>
+    </ClCompile>
+    <ClCompile Include="BalconyRailing.cpp">
+      <Filter>Source Files\objects\NguyenSyChinh</Filter>
+    </ClCompile>
+    <ClCompile Include="Stair.cpp">
+      <Filter>Source Files\objects\NguyenSyChinh</Filter>
+    </ClCompile>
+    <ClCompile Include="HouseModern.cpp">
+      <Filter>Source Files\objects\NguyenSyChinh</Filter>
+    </ClCompile>
+    <ClCompile Include="HouseModern3F.cpp">
+      <Filter>Source Files\objects\NguyenSyChinh</Filter>
+    </ClCompile>
+    <ClCompile Include="Road.cpp">
+      <Filter>Source Files\objects\NguyenSyChinh</Filter>
+    </ClCompile>
+    <ClCompile Include="Tree.cpp">
+      <Filter>Source Files\objects\NguyenSyChinh</Filter>
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
@@ -85,17 +106,11 @@
     <ClInclude Include="vec.h">
       <Filter>Header Files</Filter>
     </ClInclude>
-    <ClInclude Include="Table.h">
-      <Filter>Source Files\objects</Filter>
-    </ClInclude>
     <ClInclude Include="Globals.h">
       <Filter>Header Files</Filter>
     </ClInclude>
     <ClInclude Include="Cube.h">
       <Filter>Source Files\primitive</Filter>
-    </ClInclude>
-    <ClInclude Include="Chair.h">
-      <Filter>Source Files\objects</Filter>
     </ClInclude>
     <ClInclude Include="Scene.h">
       <Filter>Source Files\core</Filter>
@@ -116,7 +131,34 @@
       <Filter>Source Files\camera</Filter>
     </ClInclude>
     <ClInclude Include="House.h">
-      <Filter>Source Files\objects\store</Filter>
+      <Filter>Source Files\objects\NguyenSyChinh</Filter>
+    </ClInclude>
+    <ClInclude Include="Cylinder.h">
+      <Filter>Source Files\primitive</Filter>
+    </ClInclude>
+    <ClInclude Include="Cone.h">
+      <Filter>Source Files\primitive</Filter>
+    </ClInclude>
+    <ClInclude Include="TriangularPrism.h">
+      <Filter>Source Files\primitive</Filter>
+    </ClInclude>
+    <ClInclude Include="BalconyRailing.h">
+      <Filter>Source Files\objects\NguyenSyChinh</Filter>
+    </ClInclude>
+    <ClInclude Include="Stair.h">
+      <Filter>Source Files\objects\NguyenSyChinh</Filter>
+    </ClInclude>
+    <ClInclude Include="HouseModern.h">
+      <Filter>Source Files\objects\NguyenSyChinh</Filter>
+    </ClInclude>
+    <ClInclude Include="HouseModern3F.h">
+      <Filter>Source Files\objects\NguyenSyChinh</Filter>
+    </ClInclude>
+    <ClInclude Include="Road.h">
+      <Filter>Source Files\objects\NguyenSyChinh</Filter>
+    </ClInclude>
+    <ClInclude Include="Tree.h">
+      <Filter>Source Files\objects\NguyenSyChinh</Filter>
     </ClInclude>
   </ItemGroup>
 </Project>

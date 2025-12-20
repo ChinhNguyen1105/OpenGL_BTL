@@ -10,7 +10,6 @@ public:
     House();
     ~House();
 
-    // ✅ GIỐNG Y CHANG Table
     void draw(const mat4& modelMatrix) const override;
 
 private:

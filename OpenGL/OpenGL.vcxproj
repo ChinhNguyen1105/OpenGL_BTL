@@ -119,17 +119,24 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClCompile Include="BalconyRailing.cpp" />
     <ClCompile Include="camera.cpp" />
-    <ClCompile Include="Chair.cpp" />
+    <ClCompile Include="Cone.cpp" />
     <ClCompile Include="Cube.cpp" />
+    <ClCompile Include="Cylinder.cpp" />
     <ClCompile Include="Globals.cpp" />
     <ClCompile Include="House.cpp" />
+    <ClCompile Include="HouseModern.cpp" />
+    <ClCompile Include="HouseModern3F.cpp" />
     <ClCompile Include="InitShader.cpp" />
     <ClCompile Include="main.cpp" />
     <ClCompile Include="Material.cpp" />
+    <ClCompile Include="Road.cpp" />
     <ClCompile Include="Scene.cpp" />
-    <ClCompile Include="Table.cpp" />
+    <ClCompile Include="Stair.cpp" />
     <ClCompile Include="TransformShape.cpp" />
+    <ClCompile Include="Tree.cpp" />
+    <ClCompile Include="TriangularPrism.cpp" />
   </ItemGroup>
   <ItemGroup>
     <None Include="fshader1.glsl" />
@@ -137,19 +144,26 @@
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="Angel.h" />
+    <ClInclude Include="BalconyRailing.h" />
     <ClInclude Include="camera.h" />
-    <ClInclude Include="Chair.h" />
     <ClInclude Include="CheckError.h" />
+    <ClInclude Include="Cone.h" />
     <ClInclude Include="Cube.h" />
+    <ClInclude Include="Cylinder.h" />
     <ClInclude Include="Globals.h" />
     <ClInclude Include="House.h" />
+    <ClInclude Include="HouseModern.h" />
+    <ClInclude Include="HouseModern3F.h" />
     <ClInclude Include="mat.h" />
     <ClInclude Include="Material.h" />
     <ClInclude Include="MaterialLib.h" />
+    <ClInclude Include="Road.h" />
     <ClInclude Include="Scene.h" />
     <ClInclude Include="Shape.h" />
-    <ClInclude Include="Table.h" />
+    <ClInclude Include="Stair.h" />
     <ClInclude Include="TransformShape.h" />
+    <ClInclude Include="Tree.h" />
+    <ClInclude Include="TriangularPrism.h" />
     <ClInclude Include="vec.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />

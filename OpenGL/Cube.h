@@ -3,8 +3,7 @@
 #define CUBE_H
 
 #include "Shape.h"  // Kế thừa Shape
-typedef vec4 point4;
-typedef vec4 color4;
+
 class Cube : public Shape {
 public:
 

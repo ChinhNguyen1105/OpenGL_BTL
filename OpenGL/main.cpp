@@ -6,17 +6,18 @@
 #include "Globals.h"
 
 #include "TransformShape.h"
-#include "Cube.h"
-#include "Table.h"
-#include "Chair.h"
+
 #include "Scene.h"
 #include "camera.h"
 
 #include "house.h"
+#include "HouseModern.h"
+#include "HouseModern3F.h"
+#include "Road.h"
 
 // ================== CAMERA ==================
 Camera camera;
-int lastX = 400, lastY = 300;
+int lastX = 800, lastY = 800;
 bool firstMouse = true;
 
 // ================== GLOBAL ==================
@@ -112,24 +113,37 @@ void mouseMotion(int x, int y) {
         firstMouse = false;
     }
 
-    float dx = static_cast<float>(x - lastX);
-    float dy = static_cast<float>(lastY - y); // đảo trục Y
+    float dx = (float)(x - lastX);
+    float dy = (float)(lastY - y); // đảo trục Y
 
     lastX = x;
     lastY = y;
 
-    camera.yaw += dx * camera.sensitivity;
-    camera.pitch += dy * camera.sensitivity;
+    dx *= camera.sensitivity;
+    dy *= camera.sensitivity;
 
-    // Giới hạn tránh lật camera
-    if (camera.pitch > 100.0f)  camera.pitch = 100.0f;
-    if (camera.pitch < -100.0f) camera.pitch = -100.0f;
+    // Chuột trái/phải → quay ngang (quay ra sau)
+    camera.yaw += dx;
 
-    // FIX QUAN TRỌNG: cập nhật front/right/up
+    // Chuột lên/xuống → ngẩng / cúi
+    camera.pitch += dy;
+
+    // ❗ Giới hạn pitch – KHÔNG cho lật
+    if (camera.pitch > 89.0f)  camera.pitch = 89.0f;
+    if (camera.pitch < -89.0f) camera.pitch = -89.0f;
+
+    // CẬP NHẬT vector camera
     camera.updateCameraVectors();
 
     glutPostRedisplay();
+    int cx = glutGet(GLUT_WINDOW_WIDTH) / 2;
+    int cy = glutGet(GLUT_WINDOW_HEIGHT) / 2;
+
+    glutWarpPointer(cx, cy);
+    lastX = cx;
+    lastY = cy;
 }
+
 
 // ================== MAIN ==================
 int main(int argc, char** argv) {
@@ -153,24 +167,28 @@ int main(int argc, char** argv) {
 
     // ================== NHÀ ==================
     scene->addShape(new House());
+    scene->addShape(
+        new TransformShape(
+            Translate(15.0f, 0.0f, 0.0f),
+            new HouseModern()
+        )
+    );
+    scene->addShape(
+        new TransformShape(
+            Translate(-15.0f, 0.0f, 0.0f),
+            new HouseModern3F()
+        )
+    );
+    scene->addShape(
+        new TransformShape(
+            Translate(0.0f, -0.25f, 30.0f) *
+            RotateY(90.0f),
+            new RoadWithTrees()
+        )
+    );
 
     // ================== TẦNG 1 – PHÒNG KHÁCH ==================
 
-    // Bàn ở giữa phòng khách
-    scene->addShape(
-        new TransformShape(
-            Translate(0.0f, 0.2f + 0.2f, -1.5f),
-            new Table()
-        )
-    );
-
-    // Ghế 1 – bên trái bàn
-    scene->addShape(
-        new TransformShape(
-            Translate(-1.5f, 0.2f + 0.2f, -1.5f),
-            new Chair()
-        )
-    );
 
     // ===== CALLBACK =====
     glutDisplayFunc(display);

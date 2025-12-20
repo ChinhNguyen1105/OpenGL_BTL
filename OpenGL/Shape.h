@@ -4,7 +4,8 @@
 #include "Material.h"
 
 #include "Angel.h"
-
+typedef vec4 point4;
+typedef vec4 color4;
 class Shape {
 public:
     virtual ~Shape() {}  // Destructor ảo để delete đúng
