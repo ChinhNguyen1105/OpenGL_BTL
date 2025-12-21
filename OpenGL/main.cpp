@@ -5,8 +5,6 @@
 #include "Angel.h"
 #include "Globals.h"
 
-#include "TransformShape.h"
-
 #include "Scene.h"
 #include "camera.h"
 
@@ -14,6 +12,8 @@
 #include "HouseModern.h"
 #include "HouseModern3F.h"
 #include "Road.h"
+
+#include "ToyTrain.h"
 
 // ================== CAMERA ==================
 Camera camera;
@@ -188,6 +188,12 @@ int main(int argc, char** argv) {
     );
 
     // ================== TẦNG 1 – PHÒNG KHÁCH ==================
+    scene->addShape(
+        new TransformShape(
+            Translate(0.0f, 6.0f + 0.12f, 5.0f),
+            new ToyTrain(0.2f)
+        )
+    );
 
 
     // ===== CALLBACK =====

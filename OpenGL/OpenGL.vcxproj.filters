@@ -28,6 +28,12 @@
     <Filter Include="Source Files\objects\NguyenSyChinh">
       <UniqueIdentifier>{dc53c1f1-f719-49db-91c4-47e35d9ce0ee}</UniqueIdentifier>
     </Filter>
+    <Filter Include="Source Files\objects\NguyenSyChinh\Scene">
+      <UniqueIdentifier>{d0ba80d1-ae5e-48d1-bd1f-12905a603029}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\objects\NguyenSyChinh\Train">
+      <UniqueIdentifier>{101db540-f4e9-4590-afbf-81847ce0ad8c}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="main.cpp">
@@ -54,9 +60,6 @@
     <ClCompile Include="camera.cpp">
       <Filter>Source Files\camera</Filter>
     </ClCompile>
-    <ClCompile Include="House.cpp">
-      <Filter>Source Files\objects\NguyenSyChinh</Filter>
-    </ClCompile>
     <ClCompile Include="Cylinder.cpp">
       <Filter>Source Files\primitive</Filter>
     </ClCompile>
@@ -67,22 +70,37 @@
       <Filter>Source Files\primitive</Filter>
     </ClCompile>
     <ClCompile Include="BalconyRailing.cpp">
-      <Filter>Source Files\objects\NguyenSyChinh</Filter>
+      <Filter>Source Files\objects\NguyenSyChinh\Scene</Filter>
     </ClCompile>
-    <ClCompile Include="Stair.cpp">
-      <Filter>Source Files\objects\NguyenSyChinh</Filter>
+    <ClCompile Include="House.cpp">
+      <Filter>Source Files\objects\NguyenSyChinh\Scene</Filter>
     </ClCompile>
     <ClCompile Include="HouseModern.cpp">
-      <Filter>Source Files\objects\NguyenSyChinh</Filter>
+      <Filter>Source Files\objects\NguyenSyChinh\Scene</Filter>
     </ClCompile>
     <ClCompile Include="HouseModern3F.cpp">
-      <Filter>Source Files\objects\NguyenSyChinh</Filter>
+      <Filter>Source Files\objects\NguyenSyChinh\Scene</Filter>
     </ClCompile>
     <ClCompile Include="Road.cpp">
-      <Filter>Source Files\objects\NguyenSyChinh</Filter>
+      <Filter>Source Files\objects\NguyenSyChinh\Scene</Filter>
+    </ClCompile>
+    <ClCompile Include="Stair.cpp">
+      <Filter>Source Files\objects\NguyenSyChinh\Scene</Filter>
     </ClCompile>
     <ClCompile Include="Tree.cpp">
-      <Filter>Source Files\objects\NguyenSyChinh</Filter>
+      <Filter>Source Files\objects\NguyenSyChinh\Scene</Filter>
+    </ClCompile>
+    <ClCompile Include="ToyLocomotive.cpp">
+      <Filter>Source Files\objects\NguyenSyChinh\Train</Filter>
+    </ClCompile>
+    <ClCompile Include="Wheel.cpp">
+      <Filter>Source Files\objects\NguyenSyChinh\Train</Filter>
+    </ClCompile>
+    <ClCompile Include="ToyWagon.cpp">
+      <Filter>Source Files\objects\NguyenSyChinh\Train</Filter>
+    </ClCompile>
+    <ClCompile Include="ToyTrain.cpp">
+      <Filter>Source Files\objects\NguyenSyChinh\Train</Filter>
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
@@ -130,9 +148,6 @@
     <ClInclude Include="camera.h">
       <Filter>Source Files\camera</Filter>
     </ClInclude>
-    <ClInclude Include="House.h">
-      <Filter>Source Files\objects\NguyenSyChinh</Filter>
-    </ClInclude>
     <ClInclude Include="Cylinder.h">
       <Filter>Source Files\primitive</Filter>
     </ClInclude>
@@ -143,22 +158,37 @@
       <Filter>Source Files\primitive</Filter>
     </ClInclude>
     <ClInclude Include="BalconyRailing.h">
-      <Filter>Source Files\objects\NguyenSyChinh</Filter>
+      <Filter>Source Files\objects\NguyenSyChinh\Scene</Filter>
     </ClInclude>
-    <ClInclude Include="Stair.h">
-      <Filter>Source Files\objects\NguyenSyChinh</Filter>
+    <ClInclude Include="House.h">
+      <Filter>Source Files\objects\NguyenSyChinh\Scene</Filter>
     </ClInclude>
     <ClInclude Include="HouseModern.h">
-      <Filter>Source Files\objects\NguyenSyChinh</Filter>
+      <Filter>Source Files\objects\NguyenSyChinh\Scene</Filter>
     </ClInclude>
     <ClInclude Include="HouseModern3F.h">
-      <Filter>Source Files\objects\NguyenSyChinh</Filter>
+      <Filter>Source Files\objects\NguyenSyChinh\Scene</Filter>
     </ClInclude>
     <ClInclude Include="Road.h">
-      <Filter>Source Files\objects\NguyenSyChinh</Filter>
+      <Filter>Source Files\objects\NguyenSyChinh\Scene</Filter>
+    </ClInclude>
+    <ClInclude Include="Stair.h">
+      <Filter>Source Files\objects\NguyenSyChinh\Scene</Filter>
     </ClInclude>
     <ClInclude Include="Tree.h">
-      <Filter>Source Files\objects\NguyenSyChinh</Filter>
+      <Filter>Source Files\objects\NguyenSyChinh\Scene</Filter>
+    </ClInclude>
+    <ClInclude Include="ToyLocomotive.h">
+      <Filter>Source Files\objects\NguyenSyChinh\Train</Filter>
+    </ClInclude>
+    <ClInclude Include="Wheel.h">
+      <Filter>Source Files\objects\NguyenSyChinh\Train</Filter>
+    </ClInclude>
+    <ClInclude Include="ToyWagon.h">
+      <Filter>Source Files\objects\NguyenSyChinh\Train</Filter>
+    </ClInclude>
+    <ClInclude Include="ToyTrain.h">
+      <Filter>Source Files\objects\NguyenSyChinh\Train</Filter>
     </ClInclude>
   </ItemGroup>
 </Project>
