@@ -2,21 +2,24 @@
 #include "TransformShape.h"
 #include "MaterialLib.h"
 
-Door::Door(float w, float h) : width(w), height(h) {
+#include "Globals.h"
+
+Door::Door(float w, float h){
     
 	// Base
     parts.push_back(
         new TransformShape(
-            Translate(0, height / 2 + 0.5f, 0.5f) * 
-            Scale(width + 0.05f, 1.0f, 1.0f),
+            Translate(0, h / 2 + 0.5f, 0.5f) * 
+            Scale(w + 0.05f, 1.0f, 1.0f),
             new Cube()
         )
     );
 
     // door
+    std::cout << "thuc hien lai";
     parts.push_back(
         new TransformShape(
-            Scale(width, height, 0.05f),
+            Scale(w, h, 0.05f),
             new Cube()
         )
     );
@@ -29,8 +32,7 @@ Door:: ~Door() {
 }
 
 void Door::draw(const mat4& modelMatrix) const {
-    for (auto p : parts) {
-        Materials::Metal.apply();
-        p->draw(modelMatrix);
-    }
+    Materials::Metal.apply();
+    parts.at(0)->draw(modelMatrix);
+    parts.at(1)->draw(modelMatrix * Scale(0, rolledDoor, 0));
 }

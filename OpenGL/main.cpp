@@ -85,7 +85,6 @@ void reshape(int width, int height) {
     glutPostRedisplay();
 }
 
-float *forSpin = new float(1.0f);
 float temp = 0.1f;
 
 // ================== KEYBOARD ==================
@@ -101,10 +100,10 @@ void keyboard(unsigned char key, int, int) {
 
     case ' ': camera.position.y += camera.speed; break;
     case 'c': camera.position.y -= camera.speed; break;
-    case 'o': 
-        if (*forSpin <= 0.0f)  temp = 1;
-        if (*forSpin >= 1.0f) temp = -1;
-        *forSpin += temp;
+    case 'q':
+        if (rolledDoor <= 0.0f)  temp = 0.1;
+        if (rolledDoor >= 1.0f) temp = -0.1;
+        rolledDoor += temp;
     break;
 
 
@@ -161,6 +160,7 @@ int main(int argc, char** argv) {
     glutInit(&argc, argv);
     glutInitDisplayMode(GLUT_RGBA | GLUT_DOUBLE | GLUT_DEPTH);
     glutInitWindowSize(800, 600);
+    glutInitWindowPosition(100, 150);
     glutCreateWindow("Blinn-Phong Table - Hierarchical Model");
 
     // GLEW
@@ -175,7 +175,7 @@ int main(int argc, char** argv) {
     scene = new Scene();
 
     // ================== NHÀ ==================
-    scene->addShape(new House(forSpin));
+    scene->addShape(new House());
     scene->addShape(
         new TransformShape(
             Translate(15.0f, 0.0f, 0.0f),

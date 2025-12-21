@@ -90,6 +90,15 @@
     <ClCompile Include="Door.cpp">
       <Filter>Source Files\objects\TongMinhHieu</Filter>
     </ClCompile>
+    <ClCompile Include="CashierCounter.cpp">
+      <Filter>Source Files\objects\TongMinhHieu</Filter>
+    </ClCompile>
+    <ClCompile Include="SetPC.cpp">
+      <Filter>Source Files\objects\TongMinhHieu</Filter>
+    </ClCompile>
+    <ClCompile Include="StaffChair.cpp">
+      <Filter>Source Files\objects\TongMinhHieu</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <None Include="fshader1.glsl">
@@ -167,6 +176,15 @@
       <Filter>Source Files\objects\NguyenSyChinh</Filter>
     </ClInclude>
     <ClInclude Include="Door.h">
+      <Filter>Source Files\objects\TongMinhHieu</Filter>
+    </ClInclude>
+    <ClInclude Include="CashierCounter.h">
+      <Filter>Source Files\objects\TongMinhHieu</Filter>
+    </ClInclude>
+    <ClInclude Include="SetPC.h">
+      <Filter>Source Files\objects\TongMinhHieu</Filter>
+    </ClInclude>
+    <ClInclude Include="StaffChair.h">
       <Filter>Source Files\objects\TongMinhHieu</Filter>
     </ClInclude>
   </ItemGroup>

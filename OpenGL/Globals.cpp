@@ -7,3 +7,5 @@ GLuint program;
 GLuint model_loc = 0;
 GLuint view_loc = 0;
 GLuint projection_loc = 0;
+
+float rolledDoor;

@@ -14,9 +14,6 @@ private:
     vector<Shape*> parts;
     void initGPUBuffers() override {} // Door không có buffer riêng
 
-    float width;
-    float height;
-
 public:
     Door(float w, float h);
     ~Door();
