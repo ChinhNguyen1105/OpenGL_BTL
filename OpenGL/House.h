@@ -8,8 +8,8 @@
 class House : public Shape {
 public:
     House();
+    House(float *Spin = new float(1.0f));
     ~House();
-
     void draw(const mat4& modelMatrix) const override;
 
 private:
